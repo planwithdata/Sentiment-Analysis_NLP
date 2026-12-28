@@ -6,7 +6,7 @@
 
 ## Why it exists
 
-Public consultation brings in far more comments than staff can read fairly, and the loudest project drowns out the rest.
+A good consultation brings in hundreds of comments. Reading them all consistently is slow, careful work.
 
 ## How it works
 
@@ -29,7 +29,7 @@ Public consultation brings in far more comments than staff can read fairly, and 
 | Support it, with doubts | 480 | 63% |
 | Against it | 186 | 24% |
 
-The largest group is neither for nor against, and can still be won over. Three more comments could not be classified. The method is below.
+The largest group is neither fully for nor against, so its doubts are worth listening to. Three more comments could not be classified. The method is below.
 
 ---
 
