@@ -1,4 +1,37 @@
-# Sentiment Analysis of PlanRVA (Regional Planning Agency - Richmond, VA) Public Comments using Facebook's BART model
+# Reading every public comment
+
+**AI that sorts hundreds of public comments into support, doubt and opposition.**
+
+![Paper speech bubbles sorting themselves into coloured streams](assets/cover.jpg)
+
+## Why it exists
+
+Public consultation brings in far more comments than staff can read fairly, and the loudest project drowns out the rest.
+
+## How it works
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/step-1.jpg" alt=""><br><b>1. Extract</b><br>Comments are pulled from the published ConnectRVA 2045 report.</td>
+    <td width="50%" valign="top"><img src="assets/step-2.jpg" alt=""><br><b>2. Classify</b><br>A language model labels each one.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/step-3.jpg" alt=""><br><b>3. Compare</b><br>Results are charted project by project.</td>
+    <td width="50%" valign="top"><img src="assets/step-4.jpg" alt=""><br><b>4. Weigh</b><br>Support is set against what each project costs.</td>
+  </tr>
+</table>
+
+## What it changes
+
+| What people said | Comments | Share |
+|---|---|---|
+| Support it | 97 | 13% |
+| Support it, with doubts | 480 | 63% |
+| Against it | 186 | 24% |
+
+The largest group is neither for nor against, and can still be won over. Three more comments could not be classified. The method is below.
+
+---
 
 This project utilizes Natural Language Processing (NLP) techniques to perform sentiment analysis on public review comments associated with PlanRVA's Public Engagement and Outreach Report, specifically related to the development of the ConnectRVA 2045 Long-Range Transportation Plan.
 
@@ -53,3 +86,7 @@ Explore detailed visualizations of the sentiment analysis results in our [Plots 
 In the pursuit of refining the insights drawn from the sentiment analysis, future iterations of this project will focus on enhancing the accuracy of the NLP models, specifically tailored to planning-specific documents. I plan to train the pre-trained models with a curated dataset derived from urban planning texts, public comments, and other relevant documents to better capture the nuances of language used in this context. This targeted training aims to improve the model's ability to discern and classify sentiments more precisely, thereby offering more detailed and applicable insights for urban and transportation planning discussions. While the pre-trained model performed well with zero-shot classification, increasing its accuracy further will be quite relevant!
 
 
+
+---
+
+Pictures are AI-generated illustrations. More work, with tools you can try yourself: [planwithdata.github.io](https://planwithdata.github.io)
